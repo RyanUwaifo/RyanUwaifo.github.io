@@ -1,0 +1,22 @@
+body {
+    font-family: Verdana, sans-serif;
+}
+
+.checklist {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.checklist > li {
+    background-image: url("../images/unchecked.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 18px 18px;
+    padding-left: 28px;
+    line-height: 24px;
+    margin-bottom: 8px;
+}
+
+.checklist > li.checked {
+    background-image: url("../images/checked.png");
+}

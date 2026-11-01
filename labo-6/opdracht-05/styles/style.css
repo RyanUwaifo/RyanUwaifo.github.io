@@ -1,0 +1,11 @@
+body {
+    font-family: Verdana, sans-serif;
+}
+
+a {
+    background-image: url("../images/link.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 16px 16px;
+    padding-left: 24px;
+}
