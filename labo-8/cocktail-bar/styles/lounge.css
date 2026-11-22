@@ -1,0 +1,103 @@
+body {
+    font-family: Verdana, Helvetica, Arial, sans-serif;
+    font-size: 1.2em;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+}
+
+#imgHeader {
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2 {
+    color: #007e7e;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+}
+#content {
+    width: 70%;
+}
+
+#elixirs {
+    float: right;
+    width: 30%;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid #007e7e;
+    text-align: center;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    font-size: 50%;
+}
+#content {
+    width: 70%;
+}
+
+#elixirs {
+    float: right;
+    width: 30%;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid #007e7e;
+    text-align: center;
+    background-image: url("../images/cocktail.gif");
+    background-repeat: repeat-x;
+    background-position: top;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    font-size: 50%;
+}
+#elixirs h1 {
+    color: #000000;
+}
+
+#elixirs h2 {
+    color: #b03060;
+}
+
+#elixirs a:hover {
+    background-color: #8b4513;
+    color: white;
+}
+#guarantee {
+    margin: 30px;
+    padding: 20px;
+    color: #444444;
+    background-color: #a7cece;
+    border: 1px dotted white;
+    font-style: italic;
+
+    background-image: url("../images/background.gif");
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: 20px;
+}
+
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
