@@ -1,0 +1,19 @@
+body {
+    margin: 10px;
+    font-size: 1.25em;
+}
+
+article {
+    display: flow-root;
+    margin-bottom: 10px;
+}
+
+article:nth-of-type(odd) img {
+    float: right;
+    margin-left: 10px;
+}
+
+article:nth-of-type(even) img {
+    float: left;
+    margin-right: 10px;
+}
